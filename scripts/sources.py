@@ -31,7 +31,6 @@ SOURCES = {
     "yoyapai": ("yoyapai.com", "https://yoyapai.com/category/mianfeijiedian"),
     "nodetoolbox": ("NodeToolBox", "https://nodetoolbox.net/free-nodes/"),
     "freesub": ("Ruk1ng001/freeSub", "https://github.com/Ruk1ng001/freeSub"),
-    "passcro": ("zhangkaiitugithub/passcro", "https://github.com/zhangkaiitugithub/passcro"),
     "ripaojiedian": ("ripaojiedian/freenode", "https://github.com/ripaojiedian/freenode"),
     "chengaopan": ("chengaopan/AutoMergePublicNodes", "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/"),
     "peasoft": ("peasoft/NoMoreWalls", "https://raw.githubusercontent.com/peasoft/NoMoreWalls/"),
@@ -53,7 +52,6 @@ SOURCES = {
 
 FETCH_URLS = {
     "freesub": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
-    "passcro": "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml",
     "ripaojiedian": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "chengaopan": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
     "peasoft": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
