@@ -319,3 +319,78 @@ jobs:
           done
           echo "::error::推送失败"
           exit 1
+
+      - name: Telegram 通知
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          EVENT_NAME: ${{ github.event_name }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ -z "$TG_TOKEN" ] || [ -z "$TG_CHAT" ]; then
+            echo "::warning::未配置 TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID，跳过通知"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import glob, json, os, urllib.parse, urllib.request
+
+          def esc(s):
+              return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+          status = (os.environ.get("JOB_STATUS") or "unknown").strip()
+          meta = {
+              "success":   ("✅", "抓取任务成功"),
+              "failure":   ("❌", "抓取任务失败"),
+              "cancelled": ("⚠️", "抓取任务被取消"),
+          }
+          icon, title = meta.get(status, ("ℹ️", "抓取任务结束"))
+
+          event = os.environ.get("EVENT_NAME") or ""
+          trigger = {"schedule": "定时触发", "workflow_dispatch": "手动触发"}.get(event, event or "未知")
+          if (os.environ.get("DRY_RUN") or "").strip().lower() == "true":
+              trigger += "（dry_run，不提交）"
+
+          rows, total, files = [], 0, 0
+          try:
+              import yaml
+          except Exception:
+              yaml = None
+          for f in sorted(glob.glob("output/*/clash.yaml")):
+              files += 1
+              n = None
+              if yaml is not None:
+                  try:
+                      n = len((yaml.safe_load(open(f, encoding="utf-8")) or {}).get("proxies") or [])
+                  except Exception:
+                      n = None
+              size = os.path.getsize(f) / 1024 / 1024
+              if n is None:
+                  rows.append(f"· <code>{esc(f)}</code> {size:.2f} MB")
+              else:
+                  total += n
+                  rows.append(f"· <code>{esc(f)}</code> {n} 个 · {size:.2f} MB")
+
+          lines = [f"{icon} <b>{esc(title)}</b>", "",
+                   f"触发：{esc(trigger)}",
+                   f"产物：{files} 个 AIO" + (f"，共 {total} 个节点" if total else "")]
+          if rows:
+              lines += ["", *rows]
+          lines += ["", f'<a href="{os.environ.get("RUN_URL", "")}">查看运行详情</a>']
+          text = "\n".join(lines)
+
+          payload = urllib.parse.urlencode({
+              "chat_id": os.environ["TG_CHAT"],
+              "text": text,
+              "parse_mode": "HTML",
+              "disable_web_page_preview": "true",
+          }).encode()
+          url = "https://api.telegram.org/bot%s/sendMessage" % os.environ["TG_TOKEN"]
+          try:
+              with urllib.request.urlopen(urllib.request.Request(url, data=payload), timeout=30) as r:
+                  print("Telegram 通知已发送:", r.read().decode()[:200])
+          except Exception as e:
+              print("::warning::Telegram 通知发送失败:", e)
+          PY
