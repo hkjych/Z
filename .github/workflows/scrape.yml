@@ -275,11 +275,11 @@ jobs:
                   rows_c.append((f, len(d.get("proxies") or []), os.path.getsize(f) / 1024 / 1024))
               except Exception as e:
                   bad_c.append((f, str(e)))
-          # aio -> aio-all -> hkjychY -> 其余按节点数从少到多
+          # aio -> aio-all -> hkjychY -> 其余按节点数从多到少
           head_c = {"output/aio/clash.yaml": 0,
                     "output/aio-all/clash.yaml": 1,
                     "output/hkjychY/clash.yaml": 2}
-          rows_c.sort(key=lambda t: (0, head_c[t[0]]) if t[0] in head_c else (1, t[1], t[0]))
+          rows_c.sort(key=lambda t: (0, head_c[t[0]]) if t[0] in head_c else (1, -t[1], t[0]))
           for f, n, size in rows_c:
               print(f"| `{f}` | {n} | {size:.2f} MB |")
           for f, err in bad_c:
