@@ -326,6 +326,7 @@ jobs:
           TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
           JOB_STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -z "$TG_TOKEN" ] || [ -z "$TG_CHAT" ]; then
             echo "::warning::未配置 TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID，跳过通知"
@@ -346,27 +347,32 @@ jobs:
           except Exception:
               yaml = None
 
-          targets = [
-              "hkjychY/clash.yaml",
-              "aio/clash.yaml",
-              "aio-all/clash.yaml",
+          # 只报这三份产物的节点数与大小，其它不推
+          wanted = [
+              "output/aio/clash.yaml",
+              "output/aio-all/clash.yaml",
+              "output/hkjychY/clash.yaml",
           ]
-
-          lines = [f"{icon} <b>{title}</b>", ""]
-          for label in targets:
-              path = os.path.join("output", *label.split("/"))
-              if not os.path.exists(path):
-                  lines.append(f"<code>{label}</code> 缺文件")
+          rows = []
+          for f in wanted:
+              name = f[len("output/"):]
+              if not os.path.exists(f):
+                  rows.append(f"<code>{name}</code> 未生成")
                   continue
+              size = os.path.getsize(f) / 1024 / 1024
               count = None
               if yaml is not None:
                   try:
-                      count = len((yaml.safe_load(open(path, encoding="utf-8")) or {}).get("proxies") or [])
+                      count = len((yaml.safe_load(open(f, encoding="utf-8")) or {}).get("proxies") or [])
                   except Exception:
                       count = None
-              size = os.path.getsize(path) / 1024 / 1024
-              num = f"{count:,} 个" if count is not None else "解析失败"
-              lines.append(f"<code>{label}</code> {num} · {size:.2f} MB")
+              if count is None:
+                  rows.append(f"<code>{name}</code> {size:.2f} MB")
+              else:
+                  rows.append(f"<code>{name}</code> {count} 个 · {size:.2f} MB")
+
+          lines = [f"{icon} <b>{title}</b>", "", *rows, "",
+                   f'<a href="{os.environ.get("RUN_URL", "")}">运行详情</a>']
           text = "\n".join(lines)
 
           payload = urllib.parse.urlencode({
