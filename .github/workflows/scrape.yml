@@ -388,6 +388,24 @@ jobs:
                   rows.append(f"<code>{name}</code> {size:.2f} MB")
               else:
                   rows.append(f"<code>{name}</code> {count} 个 · {size:.2f} MB")
+              if name == "aio":
+                  # aio 的 sing-box 清单紧跟在 aio 那行后面
+                  boxf = "output/aio/box.json"
+                  if not os.path.exists(boxf):
+                      rows.append("<code>aio-box</code> 未生成")
+                  else:
+                      bsize = os.path.getsize(boxf) / 1024 / 1024
+                      bcount = None
+                      try:
+                          import json
+                          bd = json.load(open(boxf, encoding="utf-8")) or {}
+                          bcount = len(bd.get("outbounds") or []) + len(bd.get("endpoints") or [])
+                      except Exception:
+                          bcount = None
+                      if bcount is None:
+                          rows.append(f"<code>aio-box</code> {bsize:.2f} MB")
+                      else:
+                          rows.append(f"<code>aio-box</code> {bcount} 个 · {bsize:.2f} MB")
 
           lines = [f"{icon} <b>{title}</b>", "", *rows, "",
                    f'<a href="{os.environ.get("RUN_URL", "")}">运行详情</a>']
