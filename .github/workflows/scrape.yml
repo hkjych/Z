@@ -373,7 +373,7 @@ jobs:
           ]
           rows = []
           for f in wanted:
-              name = f[len("output/"):]
+              name = f.split("/")[1]   # 只显示目录名，去掉 /clash.yaml
               if not os.path.exists(f):
                   rows.append(f"<code>{name}</code> 未生成")
                   continue
