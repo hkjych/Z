@@ -4,179 +4,98 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: HK
-  type: vmess
-  server: fx9sc.xiaoyan.io
-  port: 16632
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-- name: US
+- name: NL
   type: http
-  server: 184.188.139.2
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: JP
-  type: vless
-  server: 139.162.101.74
+  server: 103.97.88.154
   port: 443
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  reality-opts:
-    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-    short-id: "7e1e09f4"
-- name: US - 02
-  type: http
-  server: 138.199.35.217
-  port: 9002
   username: "null"
   password: "null"
   tls: true
+  sni: 103.97.88.154
   skip-cert-verify: true
-- name: "DE"
+- name: IT
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US
   type: http
-  server: 158.173.154.2
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - 02
+  type: http
+  server: 138.199.35.199
   port: 9002
   tls: true
+  sni: 138.199.35.199
   skip-cert-verify: true
-- name: NL
-  type: vless
-  server: 196.196.148.76
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 8a2e72t.nl20.h1clayd.shop
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: "8d0d0679f42ffd98"
-- name: JP - 02
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  username: bnVsbDpudWxs
-  tls: true
 - name: US - 03
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  sni: 38.28.193.188
+  skip-cert-verify: true
+- name: US - 04
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  username: "null"
+  password: None
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
+- name: JP
+  type: http
+  server: 8.216.57.38
+  port: 443
+  tls: true
+  sni: 8.216.57.38
+  skip-cert-verify: true
+- name: NL - 02
   type: vless
-  server: 162.35.101.177
+  server: 79.182.39.135
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: 0592efg.us8.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
   skip-cert-verify: true
-  client-fingerprint: edge
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: "99f2107b03f8"
+    grpc-service-name: "5b79e8a94241"
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: "bd8f712209a9c283"
-- name: ID
-  type: http
-  server: 103.86.117.202
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: NL - 02
-  type: http
-  server: 84.17.47.146
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: DE - 02
-  type: ss
-  server: 47.254.167.157
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: HK - 02
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: "50a749f0eccb628c"
+- name: HK
   type: http
   server: fan.240104.xyz
   port: 443
   username: "null"
   password: "null"
   tls: true
-  sni: fan.240104.xyz
-- name: US - 04
-  type: socks5
-  server: 104.168.249.36
-  port: 1080
-  username: test123
-  password: test123
-- name: ES
-  type: http
-  server: 80.24.34.107
-  port: 8090
-  tls: true
-  sni: 80.24.34.107
   skip-cert-verify: true
-- name: DE - 03
-  type: hysteria2
-  server: 135.126.21.107
-  port: 443
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de2-balance.rezproffx.ru
-  skip-cert-verify: true
-- name: "CA"
+- name: US - 05
   type: http
-  server: 4.172.245.121
-  port: 443
-  tls: true
-  sni: 4.172.245.121
-  skip-cert-verify: true
-- name: JP - 03
-  type: vless
-  server: 43.130.234.128
-  port: 443
-  uuid: a2d4ddd8-4d3f-49f5-b78b-bdb3eebab9a6
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: DLYP4CSy4Ey15aYSzcYdwfW4XIuiw3_DuKunNLEDgS4
-- name: DE - 04
-  type: http
-  server: 158.173.154.3
+  server: 138.199.35.220
   port: 9002
-  username: "null"
-  password: "null"
   tls: true
+  sni: 138.199.35.220
   skip-cert-verify: true
-- name: NL - 03
+- name: IL
   type: http
-  server: 84.17.47.147
-  port: 9002
-  username: "null"
-  password: "null"
+  server: 62.90.77.30
+  port: 443
   tls: true
   skip-cert-verify: true
-- name: HK - 03
-  type: socks5
-  server: 47.76.186.28
-  port: 11408
-  username: "111"
-  password: "111"
-- name: JP - 04
+- name: SG
   type: vless
-  server: 139.162.91.247
+  server: 139.180.215.25
   port: 443
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
   tls: true
   servername: itunes.apple.com
   client-fingerprint: chrome
@@ -186,44 +105,99 @@ proxies:
     headers:
       Host: itunes.apple.com
   reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: "536d7739"
-- name: TH
+    public-key: ybu5pFdSV23WsnMNhbpa8TwV6TJd6NLZ6HX-ggww61A
+    short-id: "83f673ba"
+- name: HK - 02
   type: socks5
-  server: 109.66.136.42
-  port: 62000
-  username: r3ZzP8WW
-  password: zdnivBaI
-- name: BR
+  server: 47.76.186.28
+  port: 11408
+  username: "111"
+  password: "111"
+- name: US - 06
   type: http
-  server: 134.65.17.77
+  server: 138.199.35.219
+  port: 9002
+  tls: true
+  sni: 138.199.35.219
+  skip-cert-verify: true
+- name: US - 07
+  type: http
+  server: 23.133.176.14
   port: 443
   username: "null"
   password: "null"
   tls: true
   skip-cert-verify: true
+- name: US - 08
+  type: http
+  server: 23.133.176.14
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - 09
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  tls: true
+  sni: 138.199.35.214
+  skip-cert-verify: true
+- name: HK - 03
+  type: http
+  server: 38.55.192.122
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: "DE"
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  username: "null"
+  password: "null"
+  tls: true
+  skip-cert-verify: true
+- name: ID
+  type: vless
+  server: 130.94.95.126
+  port: 443
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: "2da72ce6"
+- name: US - 10
+  type: http
+  server: 107.91.88.70
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: US - 11
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - 12
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  username: "null"
+  password: None
+  tls: true
+  sni: 138.199.35.211
+  skip-cert-verify: true
 - name: KR
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-- name: KR - 02
   type: http
   server: 152.69.230.221
   port: 443
   tls: true
   skip-cert-verify: true
-- name: SG
+- name: KR - 02
   type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: "c0a34a"
-- name: SG - 02
-  type: http
-  server: 154.26.139.24
-  port: 443
-  tls: true
-  skip-cert-verify: true
+  server: 121.169.46.116
+  port: 1090
+  username: Og==
 - name: RU - 01
   type: vless
   server: 201.24.116.192
@@ -276,33 +250,31 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
-  - HK
-  - US
-  - JP
-  - US - 02
-  - "DE"
   - NL
-  - JP - 02
+  - IT
+  - US
+  - US - 02
   - US - 03
-  - ID
-  - NL - 02
-  - DE - 02
-  - HK - 02
   - US - 04
-  - ES
-  - DE - 03
-  - "CA"
-  - JP - 03
-  - DE - 04
-  - NL - 03
+  - JP
+  - NL - 02
+  - HK
+  - US - 05
+  - IL
+  - SG
+  - HK - 02
+  - US - 06
+  - US - 07
+  - US - 08
+  - US - 09
   - HK - 03
-  - JP - 04
-  - TH
-  - BR
+  - "DE"
+  - ID
+  - US - 10
+  - US - 11
+  - US - 12
   - KR
   - KR - 02
-  - SG
-  - SG - 02
   - RU - 01
 rules:
 - GEOSITE,CN,DIRECT

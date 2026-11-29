@@ -5,72 +5,166 @@ log-level: info
 ipv6: false
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 伊朗-001
-  type: vless
-  network: tcp
-  uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
-  server: 194.60.228.97
-  servername: base.hosamobenl.co.uk
-  port: 443
-  tls: true
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
-- name: 德国-001 |1.6MB/s
-  type: hysteria
-  server: 5.83.129.90
-  port: 54177
-  skip-cert-verify: true
-  udp: true
-  sni: apple.com
-  alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 1000
-  protocol: udp
-  up: 500
-- name: 德国-002
+- name: 其他-001
   type: vless
   network: ws
-  uuid: 313b84fa-b922-500f-9b65-acb67c040cc0
-  server: 185.197.193.137
-  servername: us2.v2less.site
-  port: 443
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  server: 104.19.52.70
+  servername: edge-fef90023.pages.dev
+  port: 8443
   skip-cert-verify: false
   tls: true
   udp: true
   tfo: false
   ws-opts:
     headers:
-      Host: us2.v2less.site
-    path: /vless
+      Host: edge-fef90023.pages.dev
+    path: /fp=chrome
+- name: 其他-002
+  type: vless
+  network: tcp
+  uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
+  server: ns2.irts.lol
+  servername: ns2.irts.lol
+  port: 443
+  tls: true
+  udp: true
+  ws-opts:
+    headers:
+      Host: ns2.irts.lol
+    path: /
   client-fingerprint: chrome
-- name: 美国-001
-  type: vmess
-  network: ws
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  server: 192.74.236.148
-  port: 30004
+- name: 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.17
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-002 |1.4MB/s
+  type: http
+  server: 193.176.84.27
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-003 |1.3MB/s
+  type: http
+  server: 193.176.84.36
+  port: 9002
   skip-cert-verify: true
   tls: true
   udp: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.91334565.xyz
-    path: /path/1733477783705
+- name: 罗马尼亚-004 |1.2MB/s
+  type: http
+  server: 193.176.84.32
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  type: http
+  server: 193.176.84.30
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-006 |1.1MB/s
+  type: http
+  server: 193.176.84.40
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-007 |1.0MB/s
+  type: http
+  server: 193.176.84.23
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-008 |1.0MB/s
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-009 |1020KB/s
+  type: http
+  server: 193.176.84.22
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-010 |968KB/s
+  type: http
+  server: 193.176.84.37
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-011 |943KB/s
+  type: http
+  server: 193.176.84.34
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-012 |891KB/s
+  type: http
+  server: 193.176.84.31
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-013 |768KB/s
+  type: http
+  server: 193.176.84.24
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-014 |731KB/s
+  type: http
+  server: 193.176.84.19
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-015 |639KB/s
+  type: http
+  server: 193.176.84.20
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-016 |622KB/s
+  type: http
+  server: 193.176.84.21
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-017 |586KB/s
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-018 |557KB/s
+  type: http
+  server: 193.176.84.39
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 罗马尼亚-019 |554KB/s
+  type: http
+  server: 193.176.84.38
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  skip-cert-verify: true
+  tls: true
 - name: 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   type: http
   server: 38.28.193.188
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+- name: 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   type: http
-  server: 209.148.53.153
-  port: 8090
+  server: 138.199.35.198
+  port: 9002
   skip-cert-verify: true
   tls: true
 - name: 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -24412,12 +24506,6 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_0c9de1a9
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_12ca5365
   port: 9002
   server: 193.176.84.34
@@ -24444,12 +24532,6 @@ proxies:
   tls: true
   type: http
   username: "null"
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_834e9703
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_8ef0180a
   password: ''
   port: 9002
@@ -24469,12 +24551,6 @@ proxies:
   tls: true
   type: http
   username: "null"
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_b09c9850
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_beaebbc0
   password: "null"
   port: 9002
@@ -24491,12 +24567,6 @@ proxies:
   tls: true
   type: http
   username: "null"
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_c562dcb3
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_c8b57947
   port: 9002
   server: 193.176.84.36
@@ -24660,18 +24730,36 @@ proxies:
   flow: xtls-rprx-vision
   name: 8元老牌专线机场
 - type: vless
-  server: 2.26.251.236
-  port: 443
+  server: free.fugui.lol
+  port: 62015
   udp: true
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
   tls: true
-  servername: mental-deprivation.ru
-  client-fingerprint: chrome
+  servername: swdist.apple.com
+  client-fingerprint: ios
   reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: "4ff31b18d1bd8227"
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: "fa514b83"
   flow: xtls-rprx-vision
-  name: 德国_61242D
+  name: 台湾_2DC2B9
+- type: vless
+  server: 185.16.110.62
+  port: 2052
+  udp: true
+  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+  name: 德国_148A7B
+- type: vmess
+  server: Ir.wbzo.ir
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  udp: true
+  name: 德国_22908F
 - type: vless
   server: 178.248.236.229
   port: 443
@@ -24684,158 +24772,126 @@ proxies:
     public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
     short-id: "d05a120d3506d2cc"
   flow: xtls-rprx-vision
-  name: 德国_C58B9A
-- type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 德国_CF61E2
+- type: vless
+  server: free.fugui.lol
+  port: 19482
   udp: true
-  name: 意大利_2FC7DD
-- type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_9C0B8B
+  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+  tls: true
+  servername: swdist.apple.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: "fa514b83"
+  flow: xtls-rprx-vision
+  name: 德国_D8EB0C
 - type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 意大利_A2883F
+  name: 意大利_048122
 - type: ss
   server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 意大利_D17025
+  name: 意大利_05E201
+- type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利_168826
 - type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 意大利_DBF352
-- type: vmess
-  server: fctwi.xiaoyan.io
-  port: 16618
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  alterId: 0
-  cipher: auto
+  name: 意大利_999741
+- type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-  name: 新加坡_F2A402
+  name: 意大利_A01D41
 - type: vless
-  server: jp2music.xyy123.win
+  server: 162.35.101.177
   port: 443
   udp: true
-  uuid: 8816de02-ceeb-4155-a539-074e8de44ee6
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: us.amazon.com
+  servername: 0592efg.us8.h1clayd.click
   client-fingerprint: chrome
   reality-opts:
-    public-key: GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc
-    short-id: "253e450553a2"
-  flow: xtls-rprx-vision
-  name: 日本_FA2815
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: "bd8f712209a9c283"
+  network: grpc
+  grpc-opts:
+    grpc-service-name: "99f2107b03f8"
+  name: 美国_B8EE4F
 - type: vless
-  server: 13.141.36.43
+  server: 31.77.138.211
   port: 443
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
   tls: true
-  servername: 6bf329t.nl18.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: "92aee92130b46fe2"
-  flow: xtls-rprx-vision
-  name: 法国_993D6F
-- type: vless
-  server: 92.118.206.218
-  port: 8443
-  udp: true
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  tls: true
-  servername: dur.sky-vault.top
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
-    short-id: "3cbc3d737fb9c4af"
-  flow: xtls-rprx-vision
-  name: 法国_F0FD13
-- type: vless
-  server: 204.138.145.163
-  port: 443
-  udp: true
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: "296654cee8d6832e"
-  flow: xtls-rprx-vision
-  name: 美国_0E02CA
-- type: vless
-  server: 2.29.62.181
-  port: 443
-  udp: true
-  uuid: b63bc3fe-8852-4ead-8d25-8d8d5bae79ae
-  tls: true
-  servername: api.steampowered.com
+  servername: fi3.setlocation.top
   client-fingerprint: firefox
   reality-opts:
-    public-key: 4hAezOnHPiz2LUH0NBpS7KmGVd7-AyOODfHWwyQ50kM
-    short-id: "fdea6c48da968d75"
+    public-key: CfkGhr_sLpU9RJouAtTUnX1CpDTK6hRKEl01wMtN4Ro
+    short-id: "ff67a6fea811a566"
   flow: xtls-rprx-vision
-  name: 芬兰_4237DA
+  name: 芬兰_3E70FF
 - type: vless
-  server: 8a2e72t.nl20.h1clayd.shop
+  server: 196.196.148.76
   port: 443
   udp: true
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   tls: true
   servername: 8a2e72t.nl20.h1clayd.shop
-  client-fingerprint: random
+  client-fingerprint: firefox
   reality-opts:
     public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
     short-id: "8d0d0679f42ffd98"
   flow: xtls-rprx-vision
-  name: 荷兰_37161D
+  name: 荷兰_26451D
 - type: vless
-  server: 185.141.34.93
-  port: 443
-  udp: true
-  uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
-  tls: true
-  servername: static.lormit.digital
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI
-    short-id: "9f07e56cfce2b9a3"
-  flow: xtls-rprx-vision
-  name: 荷兰_4D6AD6
-- type: vless
-  server: 196.196.148.85
+  server: 79.182.39.135
   port: 443
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
   client-fingerprint: firefox
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: "361d0dd59c70516f"
-  name: 荷兰_A1C7D6
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: "50a749f0eccb628c"
+  network: grpc
+  grpc-opts:
+    grpc-service-name: "5b79e8a94241"
+  name: 荷兰_41FF5C
+- type: vless
+  server: 153.56.231.73
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: "d3bd772514c87d28"
+  network: grpc
+  grpc-opts:
+    grpc-service-name: "204adda7e3da"
+  name: 荷兰_71B2A4
 - type: vless
   server: 196.196.148.90
   port: 443
@@ -24848,20 +24904,7 @@ proxies:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: "42426c882c5fcd41"
   flow: xtls-rprx-vision
-  name: 西班牙_78841F
-- type: vmess
-  server: 47.244.120.197
-  port: 23026
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
-  name: 香港_A9E59B
+  name: 西班牙_707784
 - type: vless
   server: 8.210.92.38
   port: 443
@@ -24874,14 +24917,20 @@ proxies:
     public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
     short-id: "d78318845237d9a9"
   flow: xtls-rprx-vision
-  name: 香港_C60058
-- type: ss
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  name: 香港_BEBDD5
+- type: vmess
+  server: 47.244.120.197
+  port: 44867
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
   udp: true
-  name: 香港_EEAE44
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+  name: 香港_C80A2A
 - name: BE_speednode_0001
   server: 146.70.123.98
   port: 443
@@ -25494,7 +25543,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 19350 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 19526 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -25520,18 +25569,36 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: wzmwayne/proxy-node'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 19350 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 19526 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
 - name: 🚀 节点选择(全部)
   type: select
   proxies:
-  - 伊朗-001
-  - 德国-001 |1.6MB/s
-  - 德国-002
-  - 美国-001
+  - 其他-001
+  - 其他-002
+  - 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-002 |1.4MB/s
+  - 罗马尼亚-003 |1.3MB/s
+  - 罗马尼亚-004 |1.2MB/s
+  - 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-006 |1.1MB/s
+  - 罗马尼亚-007 |1.0MB/s
+  - 罗马尼亚-008 |1.0MB/s
+  - 罗马尼亚-009 |1020KB/s
+  - 罗马尼亚-010 |968KB/s
+  - 罗马尼亚-011 |943KB/s
+  - 罗马尼亚-012 |891KB/s
+  - 罗马尼亚-013 |768KB/s
+  - 罗马尼亚-014 |731KB/s
+  - 罗马尼亚-015 |639KB/s
+  - 罗马尼亚-016 |622KB/s
+  - 罗马尼亚-017 |586KB/s
+  - 罗马尼亚-018 |557KB/s
+  - 罗马尼亚-019 |554KB/s
+  - 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  - 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -27751,18 +27818,14 @@ proxy-groups:
   - D🔴🇳🇱hos[🤖💬🔮🧩]_47dbdd00
   - D🔴🇳🇱hos[🤖💬🔮🧩]_5a16ef58
   - D🔴🇳🇱hos[🤖💬🔮🧩]_f03b1640
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_0c9de1a9
   - D🔴🇷🇴hos[🤖💬🔮🧩]_12ca5365
   - D🔴🇷🇴hos[🤖💬🔮🧩]_49894881
   - D🔴🇷🇴hos[🤖💬🔮🧩]_4b2bbcd9
   - D🔴🇷🇴hos[🤖💬🔮🧩]_5e718bf2
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_834e9703
   - D🔴🇷🇴hos[🤖💬🔮🧩]_8ef0180a
   - D🔴🇷🇴hos[🤖💬🔮🧩]_9b101db6
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_b09c9850
   - D🔴🇷🇴hos[🤖💬🔮🧩]_beaebbc0
   - D🔴🇷🇴hos[🤖💬🔮🧩]_c52f2f9b
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_c562dcb3
   - D🔴🇷🇴hos[🤖💬🔮🧩]_c8b57947
   - D🔴🇷🇴hos[🤖💬🔮🧩]_caa83497
   - D🔴🇷🇴hos[🤖💬🔮🧩]_cf95381b
@@ -27782,26 +27845,24 @@ proxy-groups:
   - U⚪🏳️ukn_016d9dc7
   - U⚪🏳️ukn_568f056a
   - 8元老牌专线机场
-  - 德国_61242D
-  - 德国_C58B9A
-  - 意大利_2FC7DD
-  - 意大利_9C0B8B
-  - 意大利_A2883F
-  - 意大利_D17025
-  - 意大利_DBF352
-  - 新加坡_F2A402
-  - 日本_FA2815
-  - 法国_993D6F
-  - 法国_F0FD13
-  - 美国_0E02CA
-  - 芬兰_4237DA
-  - 荷兰_37161D
-  - 荷兰_4D6AD6
-  - 荷兰_A1C7D6
-  - 西班牙_78841F
-  - 香港_A9E59B
-  - 香港_C60058
-  - 香港_EEAE44
+  - 台湾_2DC2B9
+  - 德国_148A7B
+  - 德国_22908F
+  - 德国_CF61E2
+  - 德国_D8EB0C
+  - 意大利_048122
+  - 意大利_05E201
+  - 意大利_168826
+  - 意大利_999741
+  - 意大利_A01D41
+  - 美国_B8EE4F
+  - 芬兰_3E70FF
+  - 荷兰_26451D
+  - 荷兰_41FF5C
+  - 荷兰_71B2A4
+  - 西班牙_707784
+  - 香港_BEBDD5
+  - 香港_C80A2A
   - BE_speednode_0001
   - BR_speednode_0002
   - DE_speednode_0003
@@ -27856,12 +27917,30 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 伊朗-001
-  - 德国-001 |1.6MB/s
-  - 德国-002
-  - 美国-001
+  - 其他-001
+  - 其他-002
+  - 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-002 |1.4MB/s
+  - 罗马尼亚-003 |1.3MB/s
+  - 罗马尼亚-004 |1.2MB/s
+  - 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-006 |1.1MB/s
+  - 罗马尼亚-007 |1.0MB/s
+  - 罗马尼亚-008 |1.0MB/s
+  - 罗马尼亚-009 |1020KB/s
+  - 罗马尼亚-010 |968KB/s
+  - 罗马尼亚-011 |943KB/s
+  - 罗马尼亚-012 |891KB/s
+  - 罗马尼亚-013 |768KB/s
+  - 罗马尼亚-014 |731KB/s
+  - 罗马尼亚-015 |639KB/s
+  - 罗马尼亚-016 |622KB/s
+  - 罗马尼亚-017 |586KB/s
+  - 罗马尼亚-018 |557KB/s
+  - 罗马尼亚-019 |554KB/s
+  - 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  - 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -30081,18 +30160,14 @@ proxy-groups:
   - D🔴🇳🇱hos[🤖💬🔮🧩]_47dbdd00
   - D🔴🇳🇱hos[🤖💬🔮🧩]_5a16ef58
   - D🔴🇳🇱hos[🤖💬🔮🧩]_f03b1640
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_0c9de1a9
   - D🔴🇷🇴hos[🤖💬🔮🧩]_12ca5365
   - D🔴🇷🇴hos[🤖💬🔮🧩]_49894881
   - D🔴🇷🇴hos[🤖💬🔮🧩]_4b2bbcd9
   - D🔴🇷🇴hos[🤖💬🔮🧩]_5e718bf2
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_834e9703
   - D🔴🇷🇴hos[🤖💬🔮🧩]_8ef0180a
   - D🔴🇷🇴hos[🤖💬🔮🧩]_9b101db6
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_b09c9850
   - D🔴🇷🇴hos[🤖💬🔮🧩]_beaebbc0
   - D🔴🇷🇴hos[🤖💬🔮🧩]_c52f2f9b
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_c562dcb3
   - D🔴🇷🇴hos[🤖💬🔮🧩]_c8b57947
   - D🔴🇷🇴hos[🤖💬🔮🧩]_caa83497
   - D🔴🇷🇴hos[🤖💬🔮🧩]_cf95381b
@@ -30112,26 +30187,24 @@ proxy-groups:
   - U⚪🏳️ukn_016d9dc7
   - U⚪🏳️ukn_568f056a
   - 8元老牌专线机场
-  - 德国_61242D
-  - 德国_C58B9A
-  - 意大利_2FC7DD
-  - 意大利_9C0B8B
-  - 意大利_A2883F
-  - 意大利_D17025
-  - 意大利_DBF352
-  - 新加坡_F2A402
-  - 日本_FA2815
-  - 法国_993D6F
-  - 法国_F0FD13
-  - 美国_0E02CA
-  - 芬兰_4237DA
-  - 荷兰_37161D
-  - 荷兰_4D6AD6
-  - 荷兰_A1C7D6
-  - 西班牙_78841F
-  - 香港_A9E59B
-  - 香港_C60058
-  - 香港_EEAE44
+  - 台湾_2DC2B9
+  - 德国_148A7B
+  - 德国_22908F
+  - 德国_CF61E2
+  - 德国_D8EB0C
+  - 意大利_048122
+  - 意大利_05E201
+  - 意大利_168826
+  - 意大利_999741
+  - 意大利_A01D41
+  - 美国_B8EE4F
+  - 芬兰_3E70FF
+  - 荷兰_26451D
+  - 荷兰_41FF5C
+  - 荷兰_71B2A4
+  - 西班牙_707784
+  - 香港_BEBDD5
+  - 香港_C80A2A
   - BE_speednode_0001
   - BR_speednode_0002
   - DE_speednode_0003
@@ -30184,12 +30257,30 @@ proxy-groups:
 - name: 📦 anaer
   type: select
   proxies:
-  - 伊朗-001
-  - 德国-001 |1.6MB/s
-  - 德国-002
-  - 美国-001
+  - 其他-001
+  - 其他-002
+  - 罗马尼亚-001 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-002 |1.4MB/s
+  - 罗马尼亚-003 |1.3MB/s
+  - 罗马尼亚-004 |1.2MB/s
+  - 罗马尼亚-005 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
+  - 罗马尼亚-006 |1.1MB/s
+  - 罗马尼亚-007 |1.0MB/s
+  - 罗马尼亚-008 |1.0MB/s
+  - 罗马尼亚-009 |1020KB/s
+  - 罗马尼亚-010 |968KB/s
+  - 罗马尼亚-011 |943KB/s
+  - 罗马尼亚-012 |891KB/s
+  - 罗马尼亚-013 |768KB/s
+  - 罗马尼亚-014 |731KB/s
+  - 罗马尼亚-015 |639KB/s
+  - 罗马尼亚-016 |622KB/s
+  - 罗马尼亚-017 |586KB/s
+  - 罗马尼亚-018 |557KB/s
+  - 罗马尼亚-019 |554KB/s
+  - 美国-001 |3.3MB/s|TK-US|YT-US|GPT⁺-US|GM-US
   - 美国-002 |3.2MB/s|TK-US|YT-US|GPT⁺-US|GM-US
-  - 美国-003 |1.5MB/s|TK-US|YT-US|GPT⁺-US|GM-US
+  - 美国-003 |1.0MB/s|TK-US|GPT⁺-US
   - 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   - 荷兰-002 |1.8MB/s|TK-NL|GPT⁺-NL
   - 荷兰-003 |1.8MB/s|TK-NL|GPT⁺-NL|GM-NL
@@ -32421,18 +32512,14 @@ proxy-groups:
   - D🔴🇳🇱hos[🤖💬🔮🧩]_47dbdd00
   - D🔴🇳🇱hos[🤖💬🔮🧩]_5a16ef58
   - D🔴🇳🇱hos[🤖💬🔮🧩]_f03b1640
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_0c9de1a9
   - D🔴🇷🇴hos[🤖💬🔮🧩]_12ca5365
   - D🔴🇷🇴hos[🤖💬🔮🧩]_49894881
   - D🔴🇷🇴hos[🤖💬🔮🧩]_4b2bbcd9
   - D🔴🇷🇴hos[🤖💬🔮🧩]_5e718bf2
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_834e9703
   - D🔴🇷🇴hos[🤖💬🔮🧩]_8ef0180a
   - D🔴🇷🇴hos[🤖💬🔮🧩]_9b101db6
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_b09c9850
   - D🔴🇷🇴hos[🤖💬🔮🧩]_beaebbc0
   - D🔴🇷🇴hos[🤖💬🔮🧩]_c52f2f9b
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_c562dcb3
   - D🔴🇷🇴hos[🤖💬🔮🧩]_c8b57947
   - D🔴🇷🇴hos[🤖💬🔮🧩]_caa83497
   - D🔴🇷🇴hos[🤖💬🔮🧩]_cf95381b
@@ -32455,26 +32542,24 @@ proxy-groups:
   type: select
   proxies:
   - 8元老牌专线机场
-  - 德国_61242D
-  - 德国_C58B9A
-  - 意大利_2FC7DD
-  - 意大利_9C0B8B
-  - 意大利_A2883F
-  - 意大利_D17025
-  - 意大利_DBF352
-  - 新加坡_F2A402
-  - 日本_FA2815
-  - 法国_993D6F
-  - 法国_F0FD13
-  - 美国_0E02CA
-  - 芬兰_4237DA
-  - 荷兰_37161D
-  - 荷兰_4D6AD6
-  - 荷兰_A1C7D6
-  - 西班牙_78841F
-  - 香港_A9E59B
-  - 香港_C60058
-  - 香港_EEAE44
+  - 台湾_2DC2B9
+  - 德国_148A7B
+  - 德国_22908F
+  - 德国_CF61E2
+  - 德国_D8EB0C
+  - 意大利_048122
+  - 意大利_05E201
+  - 意大利_168826
+  - 意大利_999741
+  - 意大利_A01D41
+  - 美国_B8EE4F
+  - 芬兰_3E70FF
+  - 荷兰_26451D
+  - 荷兰_41FF5C
+  - 荷兰_71B2A4
+  - 西班牙_707784
+  - 香港_BEBDD5
+  - 香港_C80A2A
 - name: 📦 zhangkaiitugithub/passcro
   type: select
   proxies:
