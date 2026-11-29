@@ -30,9 +30,7 @@ SOURCES = {
     # 页面型来源(订阅地址每日变化,由 scrape_page_sources.py 解析)
     "yoyapai": ("yoyapai.com", "https://yoyapai.com/category/mianfeijiedian"),
     "nodetoolbox": ("NodeToolBox", "https://nodetoolbox.net/free-nodes/"),
-    "au1rxx": ("Au1rxx/free-vpn-subscriptions", "https://github.com/Au1rxx/free-vpn-subscriptions"),
     "freesub": ("Ruk1ng001/freeSub", "https://github.com/Ruk1ng001/freeSub"),
-    "xiaoji235": ("xiaoji235/airport-free", "https://github.com/xiaoji235/airport-free"),
     "passcro": ("zhangkaiitugithub/passcro", "https://github.com/zhangkaiitugithub/passcro"),
     "ripaojiedian": ("ripaojiedian/freenode", "https://github.com/ripaojiedian/freenode"),
     "chengaopan": ("chengaopan/AutoMergePublicNodes", "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/"),
@@ -44,7 +42,6 @@ SOURCES = {
     "Leon406": ("Leon406/SubCrawler", "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/a11"),
     "shaoyou": ("shaoyouvip/free", "https://raw.githubusercontent.com/shaoyouvip/free/"),
     "kooker": ("kooker/FreeSubsCheck","https://raw.githubusercontent.com/kooker/FreeSubsCheck/"),
-    "ovmvo": ("ovmvo/FreeSub","https://raw.githubusercontent.com/ovmvo/FreeSub/refs/heads/main/sub/permanent/"),
     "zhuhaiuk": ("zhuhaiuk/free-nodes","https://raw.githubusercontent.com/zhuhaiuk/free-nodes/"),
     "g-hunter-g": ("g-hunter-g/awesome-vpn", "https://raw.githubusercontent.com/g-hunter-g/awesome-vpn/"),
     "barabama": ("Barabama/FreeNodes", "https://github.com/Barabama/FreeNodes"),
@@ -56,9 +53,7 @@ SOURCES = {
 }
 
 FETCH_URLS = {
-    "au1rxx": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
     "freesub": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
-    "xiaoji235": "https://raw.githubusercontent.com/xiaoji235/airport-free/main/clash/clashnodecc.txt",
     "passcro": "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml",
     "ripaojiedian": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "chengaopan": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
@@ -70,7 +65,6 @@ FETCH_URLS = {
     "Leon406": "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/a11",
     "shaoyou": "https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml",
     "kooker": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
-    "ovmvo": "https://raw.githubusercontent.com/ovmvo/FreeSub/refs/heads/main/sub/permanent/mihomo.yaml",
     "zhuhaiuk": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
     "g-hunter-g": "https://raw.githubusercontent.com/g-hunter-g/awesome-vpn/refs/heads/main/key.txt",
     "barabama": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml",
