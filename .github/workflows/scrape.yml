@@ -268,13 +268,22 @@ jobs:
           print("## 本轮产物\n")
           print("| 文件 | 节点数 | 大小 |")
           print("| --- | --- | --- |")
-          for f in sorted(glob.glob("output/*/clash.yaml"), key=_order):
+          rows_c, bad_c = [], []
+          for f in glob.glob("output/*/clash.yaml"):
               try:
                   d = yaml.safe_load(open(f, encoding="utf-8")) or {}
-                  size = os.path.getsize(f) / 1024 / 1024
-                  print(f"| `{f}` | {len(d.get('proxies') or [])} | {size:.2f} MB |")
+                  rows_c.append((f, len(d.get("proxies") or []), os.path.getsize(f) / 1024 / 1024))
               except Exception as e:
-                  print(f"| `{f}` | 解析失败: {e} | - |")
+                  bad_c.append((f, str(e)))
+          # aio -> aio-all -> hkjychY -> 其余按节点数从少到多
+          head_c = {"output/aio/clash.yaml": 0,
+                    "output/aio-all/clash.yaml": 1,
+                    "output/hkjychY/clash.yaml": 2}
+          rows_c.sort(key=lambda t: (0, head_c[t[0]]) if t[0] in head_c else (1, t[1], t[0]))
+          for f, n, size in rows_c:
+              print(f"| `{f}` | {n} | {size:.2f} MB |")
+          for f, err in bad_c:
+              print(f"| `{f}` | 解析失败: {err} | - |")
 
           boxes = sorted(glob.glob("output/*/box.json"), key=_order)
           if boxes:
