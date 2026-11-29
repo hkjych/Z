@@ -52,7 +52,7 @@ SOURCES = {
     "lanzm": ("lanzm/MetaFetch", "https://raw.githubusercontent.com/lanzm/MetaFetch/"),
     "1000ttank": ("1000ttank/free-vpn-clash-aggregator","https://raw.githubusercontent.com/1000ttank/free-vpn-clash-aggregator/"),
     "Eleven1985": ("Eleven1985/Scrape-By-Country","https://raw.githubusercontent.com/Eleven1985/Scrape-By-Country/"),
-    "hkjychY": ("hkjych/Y", "https://gist.githubusercontent.com/hkjych/y/"),
+    "Y": ("hkjych/Y", "https://gist.githubusercontent.com/hkjych/y/"),
 }
 
 FETCH_URLS = {
@@ -78,5 +78,5 @@ FETCH_URLS = {
     "lanzm": "https://raw.githubusercontent.com/lanzm/MetaFetch/refs/heads/master/list.meta.yml",
     "1000ttank": "https://raw.githubusercontent.com/1000ttank/free-vpn-clash-aggregator/refs/heads/main/output/clash.yaml",
     "Eleven1985": "https://raw.githubusercontent.com/Eleven1985/Scrape-By-Country/refs/heads/main/configs/protocols/AllProtocols.txt",
-    "hkjychY": "https://raw.githubusercontent.com/hkjych/y/refs/heads/main/sub/sub_all_url_check.txt",
+    "Y": "https://raw.githubusercontent.com/hkjych/y/refs/heads/main/sub/sub_all_url_check.txt",
 }
