@@ -257,10 +257,16 @@ jobs:
           import os
           import yaml
 
+          def _order(path):
+              # aio 置顶，其次 aio-all，其余按名字
+              pri = {"output/aio/clash.yaml": 0, "output/aio-all/clash.yaml": 1,
+                     "output/aio/box.json": 0, "output/aio-all/box.json": 1}
+              return (pri.get(path, 9), path)
+
           print("## 本轮产物\n")
           print("| 文件 | 节点数 | 大小 |")
           print("| --- | --- | --- |")
-          for f in sorted(glob.glob("output/*/clash.yaml")):
+          for f in sorted(glob.glob("output/*/clash.yaml"), key=_order):
               try:
                   d = yaml.safe_load(open(f, encoding="utf-8")) or {}
                   size = os.path.getsize(f) / 1024 / 1024
@@ -268,18 +274,19 @@ jobs:
               except Exception as e:
                   print(f"| `{f}` | 解析失败: {e} | - |")
 
-          boxes = sorted(glob.glob("output/*/box.json"))
+          boxes = sorted(glob.glob("output/*/box.json"), key=_order)
           if boxes:
               import json
               import os
               print("\n## sing-box 节点清单\n")
-              print("| 文件 | 出站 | endpoint | 大小 |")
-              print("| --- | --- | --- | --- |")
+              print("| 文件 | 节点数 | 大小 |")
+              print("| --- | --- | --- |")
               for f in boxes:
                   try:
                       d = json.load(open(f, encoding="utf-8")) or {}
                       size = os.path.getsize(f) / 1024 / 1024
-                      print(f"| `{f}` | {len(d.get('outbounds') or [])} | {len(d.get('endpoints') or [])} | {size:.2f} MB |")
+                      count = len(d.get('outbounds') or []) + len(d.get('endpoints') or [])
+                      print(f"| `{f}` | {count} | {size:.2f} MB |")
                   except Exception as e:
                       print(f"| `{f}` | 解析失败: {e} |")
           PY
