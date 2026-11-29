@@ -260,7 +260,9 @@ jobs:
           def _order(path):
               # aio 置顶，其次 aio-all，其余按名字
               pri = {"output/aio/clash.yaml": 0, "output/aio-all/clash.yaml": 1,
-                     "output/aio/box.json": 0, "output/aio-all/box.json": 1}
+                     "output/hkjychY/clash.yaml": 2,
+                     "output/aio/box.json": 0, "output/aio-all/box.json": 1,
+                     "output/hkjychY/box.json": 2}
               return (pri.get(path, 9), path)
 
           print("## 本轮产物\n")
