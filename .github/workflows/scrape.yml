@@ -38,6 +38,10 @@ jobs:
     permissions:
       contents: write
     steps:
+      # 记下 job 真正开始执行的时刻（不含排队），供最后的 Telegram 通知算耗时
+      - name: 记录任务开始时间
+        run: echo "JOB_STARTED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+
       - name: Checkout
         uses: actions/checkout@v7.0.1
 
@@ -341,6 +345,7 @@ jobs:
           TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
           JOB_STATUS: ${{ job.status }}
+          RUN_STARTED_AT: ${{ github.run_started_at }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -z "$TG_TOKEN" ] || [ -z "$TG_CHAT" ]; then
@@ -404,8 +409,45 @@ jobs:
                       else:
                           rows.append(f"<code>aio-box</code> {bcount} 个 · {bsize:.2f} MB")
 
-          lines = [f"{icon} <b>{title}</b>", "", *rows, "",
-                   f'<a href="{os.environ.get("RUN_URL", "")}">运行详情</a>']
+          # 任务开始时间与运行消耗时间
+          # JOB_STARTED_AT 来自第一步的 date -u（不含排队）；
+          # 拿不到时退回 github.run_started_at（含排队时间）。
+          from datetime import datetime, timedelta, timezone
+
+          CST = timezone(timedelta(hours=8))
+
+          def _parse_iso(ts):
+              ts = (ts or "").strip()
+              if not ts:
+                  return None
+              try:
+                  dt = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+              except ValueError:
+                  return None
+              return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+          started = _parse_iso(os.environ.get("JOB_STARTED_AT")) or _parse_iso(
+              os.environ.get("RUN_STARTED_AT"))
+          timing = []
+          if started:
+              elapsed = max(0, int((datetime.now(timezone.utc) - started).total_seconds()))
+              hours, rest = divmod(elapsed, 3600)
+              minutes, seconds = divmod(rest, 60)
+              if hours:
+                  duration = f"{hours} 小时 {minutes} 分 {seconds} 秒"
+              elif minutes:
+                  duration = f"{minutes} 分 {seconds} 秒"
+              else:
+                  duration = f"{seconds} 秒"
+              timing = [
+                  f"🕒 开始：{started.astimezone(CST):%Y-%m-%d %H:%M:%S}（UTC+8）",
+                  f"⏱ 耗时：{duration}",
+              ]
+
+          lines = [f"{icon} <b>{title}</b>", "", *rows]
+          if timing:
+              lines += ["", *timing]
+          lines += ["", f'<a href="{os.environ.get("RUN_URL", "")}">运行详情</a>']
           text = "\n".join(lines)
 
           payload = urllib.parse.urlencode({
