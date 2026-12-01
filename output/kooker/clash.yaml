@@ -1,115 +1,82 @@
 proxies:
-- name: 🇺🇸US_1|861KB/s
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 🇫🇷FR_1|2.1MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK_1|7.9MB/s
+  network: ws
+  port: 16622
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: "55"
+  name: 🇺🇸US_1|1.2MB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.131
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: "11"
+- name: 🇺🇸US_2|3.2MB/s
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_3|2.1MB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: 🇮🇹IT_1|1.0MB/s
+  password: JdFlrZhqHP
+  port: 1080
+  server: 69.16.157.244
+  skip-cert-verify: true
+  type: socks5
+  username: ufCobhydz4Wd
+- name: 🇺🇸US_4|834KB/s
   password: "null"
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
   username: "null"
-- name: 🇮🇪IE_1|2.1MB/s
+- name: 🇺🇸US_5|3.3MB/s
+  password: "null"
   port: 443
-  server: 18.200.158.139
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: "55"
-  name: 🇫🇷FR_1|1.1MB/s
-  obfs: ''
-  port: 36699
-  protocol: ''
-  server: 163.172.117.163
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: "11"
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: "55"
-  name: 🇺🇸US_2|549KB/s
-  obfs: ''
-  port: 22335
-  protocol: ''
-  server: 198.200.57.142
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: "11"
-- down: ''
-  name: 🇩🇪DE_1|4.0MB/s
-  obfs: salamander
-  obfs-password: ovhugc2itg9w5jyx
-  password: 71rv8razg7dylovi
-  port: 30000
-  server: 128.140.7.223
-  skip-cert-verify: false
-  sni: dash.mahdighofran.xyz
-  type: hysteria2
-  udp: true
-  up: ''
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇵🇱PL_1|2.1MB/s
-  network: tcp
-  packet-encoding: xudp
-  port: 12443
-  server: oral.angelmh.cv
-  tls: true
-  type: vless
-  udp: true
-  uuid: 60637790-bcdc-4b2e-bdba-1843c5b4ca2f
-  xudp: true
-  servername: oral.angelmh.cv
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: "76abc13840ec"
-  name: 🇳🇱NL_1|2.2MB/s
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
-    short-id: "2fb4dfb30416d611"
-  server: f5c43cg.nl2.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  xudp: true
-  servername: f5c43cg.nl2.h1clayd.click
-- name: 🇳🇱NL_2|1.9MB/s
-  password: ''
-  port: 9443
-  server: 149.36.51.161
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇨🇿CZ_1|2.1MB/s
-  password: ''
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_2|1.8MB/s
+  username: "null"
+- name: 🇩🇪DE_1|1.6MB/s
   password: None
   port: 443
   server: 149.36.50.1
@@ -117,61 +84,69 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇫🇷FR_2|2.6MB/s
+- name: 🇫🇷FR_2|2.1MB/s
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇬🇧GB_1|1.7MB/s
+- name: 🇬🇧GB_1|1.4MB/s
   port: 443
   server: 212.102.63.31
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_3|2.1MB/s
+- name: 🇳🇱NL_1|1.7MB/s
   port: 443
   server: 149.36.51.129
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇪🇨EC_1|1.2MB/s
-  port: 9443
-  server: 38.165.231.71
+- name: 🇰🇷KR_1|4.8MB/s
+  port: 1080
+  server: 59.11.209.162
+  skip-cert-verify: true
+  type: socks5
+- name: 🇺🇸US_6|1.2MB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 5443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  tls: true
+  type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- name: 🇨🇦CA_1|1.2MB/s
+  port: 443
+  server: 206.223.183.13
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇨🇿CZ_1|603KB/s
+  port: 443
+  server: 185.216.35.66
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇰🇷KR_1|2.5MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
-  name: ❓Other_1|2.1MB/s
-  network: grpc
-  port: 8443
-  server: 159.194.197.39
-  tls: true
-  type: vless
-  udp: true
-  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
-  xudp: true
-  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
-- name: 🇷🇴RO_1|2.2MB/s
+- name: 🇺🇸US_7|1.6MB/s
+  password: "null"
   port: 9002
-  server: 193.176.84.30
+  server: 138.199.35.217
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇷🇸RS_1|1.3MB/s
+  username: "null"
+- name: 🇺🇸US_8|2.0MB/s
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇷🇸RS_1|1.2MB/s
   port: 443
   server: 146.70.221.18
   skip-cert-verify: true
@@ -181,7 +156,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  name: 🇩🇪DE_3|1.3MB/s
+  name: 🇩🇪DE_2|849KB/s
   network: xhttp
   port: 443
   server: willowbank.moltex.click
@@ -194,33 +169,14 @@ proxies:
     mode: auto
     path: /api/de2/sync
   servername: daylily.moltex.click
-- client-fingerprint: chrome
-  name: 🇳🇱NL_4|1.3MB/s
-  network: xhttp
-  port: 443
-  server: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-- name: 🇧🇪BE_1|998KB/s
+- name: 🇧🇪BE_1|1.1MB/s
   port: 443
   server: 146.70.123.98
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_4|1.2MB/s
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_5|754KB/s
+- name: 🇩🇪DE_3|982KB/s
   password: None
   port: 9002
   server: 158.173.154.4
@@ -228,14 +184,37 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_6|1.3MB/s
+- name: 🇩🇪DE_4|1.3MB/s
   port: 9002
   server: 158.173.154.5
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_5|837KB/s
+- name: 🇮🇪IE_1|1.5MB/s
+  port: 443
+  server: 34.249.214.108
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇮🇪IE_2|1.7MB/s
+  port: 443
+  server: 18.200.158.139
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_2|1.6MB/s
+  password: "null"
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: "null"
+- name: 🇳🇱NL_3|994KB/s
   password: "null"
   port: 9002
   server: 84.17.47.125
@@ -244,22 +223,14 @@ proxies:
   type: http
   udp: true
   username: "null"
-- name: 🇳🇱NL_6|1.4MB/s
+- name: 🇳🇱NL_4|596KB/s
   port: 9002
   server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_7|1.7MB/s
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_2|2.0MB/s
+- name: 🇷🇴RO_1|2.0MB/s
   password: None
   port: 9002
   server: 193.176.84.24
@@ -267,7 +238,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇹🇼TW_1|739KB/s
+- name: 🇹🇼TW_1|3.4MB/s
   password: "0324fbc29561"
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -276,66 +247,6 @@ proxies:
   type: anytls
   udp: true
   username: "0324fbc29561"
-- name: 🇺🇸US_3|1.5MB/s
-  password: "0324fbc29561"
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: "0324fbc29561"
-- name: 🇮🇩ID_1|781KB/s
-  password: APJ7RmY9
-  port: 62000
-  server: 202.155.99.212
-  skip-cert-verify: true
-  type: socks5
-  username: gebHTLF6
-- name: 🇹🇭TH_1|658KB/s
-  password: KT5hiU8o
-  port: 42000
-  server: 104.234.70.82
-  skip-cert-verify: true
-  type: socks5
-  username: rnt2L4XO
-- name: 🇹🇭TH_2|3.4MB/s
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.202
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: 🇹🇭TH_3|1.0MB/s
-  password: ao3W5ZML
-  port: 42000
-  server: 168.222.8.4
-  skip-cert-verify: true
-  type: socks5
-  username: JPjarpW3
-- client-fingerprint: ios
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_7|554KB/s
-  network: tcp
-  port: 19482
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: "fa514b83"
-  server: free.fugui.lol
-  tls: true
-  type: vless
-  udp: true
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  xudp: true
-  servername: swdist.apple.com
-- name: 🇻🇳VN_1|2.2MB/s
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  skip-cert-verify: true
-  type: socks5
-  username: qT46DZLv
 - name: '说明-来源: kooker/FreeSubsCheck'
   type: trojan
   server: 127.0.0.1
@@ -343,7 +254,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1190 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1179 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -369,7 +280,7 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: kooker/FreeSubsCheck'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1190 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1179 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
 - name: 🚀 节点选择
