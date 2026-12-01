@@ -1,5 +1,118 @@
 proxies:
+- name: 英国+
+  type: vless
+  server: 167.172.35.223
+  port: 443
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  udp: true
+- name: '英国+ #2'
+  type: vless
+  server: 31.76.127.59
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v9-eim.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v9-eim.pages.dev
 - name: 英国+伦敦南岸大学
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+- name: 新西兰+
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国+Xerox
+  type: vless
+  server: 13.141.36.10
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: "361d0dd59c70516f"
+- name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司
+  type: vmess
+  server: 172.245.106.236
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: '新西兰+ #2'
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 爱沙尼亚+
+  type: vless
+  server: 196.196.148.76
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 8a2e72t.nl20.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: "8d0d0679f42ffd98"
+- name: 美国+华盛顿Cogent通信公司
+  type: vless
+  server: 38.47.116.125
+  port: 443
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  udp: true
+  tls: true
+  servername: xzf.wzs.cs.do
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xzf.wzs.cs.do
+- name: '英国+ #3'
+  type: vless
+  server: 2.26.251.236
+  port: 443
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mental-deprivation.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: "4ff31b18d1bd8227"
+- name: 俄罗斯+
+  type: vless
+  server: 178.248.236.229
+  port: 443
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 144.hexdey.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+    short-id: "d05a120d3506d2cc"
+- name: '英国+伦敦南岸大学 #2'
   type: vless
   server: 136.148.83.71
   port: 443
@@ -7,45 +120,6 @@ proxies:
   udp: true
   tls: true
   servername: wccfu-ru-79dc.my-fade.cloud
-- name: 塞舌尔+
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v1-6b09ce88.vmagnum.win
-  alpn:
-  - h2
-  client-fingerprint: firefox
-- name: 新西兰+
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 俄罗斯+
-  type: vless
-  server: 46.243.235.172
-  port: 443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 46.243.235.172
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho
-    short-id: "4a8bb8586111eb8d"
-- name: '新西兰+ #2'
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 伊朗+
   type: vless
   server: 217.60.57.76
@@ -55,24 +129,55 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: glyphs.larchstatic.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: "c41e35299956dfb4"
 - name: '新西兰+ #3'
   type: ss
-  server: 202.50.253.36
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '新西兰+ #4'
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '美国+Xerox #2'
+  type: vless
+  server: 13.141.36.63
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: "6976d670818644cc"
+- name: '美国+Xerox #3'
+  type: vless
+  server: 13.141.36.43
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6bf329t.nl18.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: "92aee92130b46fe2"
+- name: 西班牙+
+  type: vless
+  server: 5f3313t.de13.h1clayd.click
+  port: 443
+  uuid: 56eed8be-2e9d-4cc3-b07e-44eb3de95109
+  udp: true
+  tls: true
+  servername: 5f3313t.de13.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qj3x7tp0rgUDhBdtTIuhKY7val2hO0moPpWwb7qo_wo
+    short-id: "177fcee5bc01d938"
 - name: '说明-来源: Pawdroid/Free-servers'
   type: trojan
   server: 127.0.0.1
@@ -80,7 +185,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 28 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 76 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -106,6 +211,6 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: Pawdroid/Free-servers'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 28 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 76 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
