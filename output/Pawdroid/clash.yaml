@@ -34,23 +34,35 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: 1.3.3.7
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: "db04ce8bdb8900f1"
-- name: '爱沙尼亚+ #2'
+- name: 爱沙尼亚+
   type: vless
-  server: 196.196.148.90
+  server: 196.196.148.85
   port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: "361d0dd59c70516f"
+- name: 爱尔兰+
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: 7aa271t.es9.h1clayd.click
-  client-fingerprint: chrome
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: "42426c882c5fcd41"
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: "449f801b009f33f4"
 - name: 伊朗+
   type: vless
   server: 217.60.57.76
@@ -64,19 +76,40 @@ proxies:
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: "c41e35299956dfb4"
-- name: '伊朗+ #2'
-  type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+- name: 新西兰+
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  flow: xtls-rprx-vision
+- name: '爱沙尼亚+ #2'
+  type: vless
+  server: 196.196.148.247
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
   tls: true
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
+  servername: 6bab49t.pl4.h1clayd.click
+  client-fingerprint: firefox
   reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: "8c5d1aac44870976"
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: "3fa7061ba75a8305"
+- name: '新西兰+ #2'
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司
+  type: vmess
+  server: 172.245.106.236
+  port: 23567
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  udp: true
 - name: '新西兰+ #3'
   type: ss
   server: 202.50.253.99
@@ -91,7 +124,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 24 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 43 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -117,6 +150,6 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: Pawdroid/Free-servers'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 24 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 43 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
