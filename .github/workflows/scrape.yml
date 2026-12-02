@@ -21,6 +21,9 @@ on:
         default: true
       # 两个都选 false 时:AIO 直接合并(不测延迟/带宽)
 
+  repository_dispatch:           # 由 hkjych/Y 抓取完成时自动触发
+    types: [y-fetch-done]        # 也可手动: POST /repos/hkjych/Z/dispatches
+
 # 同一时间只跑一轮,避免两次运行互相 push 冲突
 concurrency:
   group: scrape
@@ -39,6 +42,14 @@ jobs:
       contents: write
     steps:
       # 记下 job 真正开始执行的时刻（不含排队），供最后的 Telegram 通知算耗时
+      - name: 记录触发来源
+        run: |
+          echo "触发方式: ${{ github.event_name }}"
+          echo "来源仓库: ${{ github.event.client_payload.source }}"
+          echo "来源运行: ${{ github.event.client_payload.run_url }}"
+          echo "来源结论: ${{ github.event.client_payload.conclusion }}"
+          echo "发送时间: ${{ github.event.client_payload.sent_at }}"
+
       - name: 记录任务开始时间
         run: echo "JOB_STARTED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
 
