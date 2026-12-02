@@ -3,19 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vless
-  server: 122.9.123.248
-  port: 44306
-  udp: true
-  uuid: 9195e0f1-f466-4e69-838f-a95519b5d45e
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
-    short-id: "c11a9913"
-  flow: xtls-rprx-vision
-  name: 8元老牌专线机场
 - type: vmess
   server: 47.244.120.197
   port: 44867
@@ -28,100 +15,92 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-  name: 香港_2853D3
+  name: 8元老牌专线机场
 - type: vless
-  server: free.fugui.lol
-  port: 47396
-  udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-  tls: true
-  servername: swdist.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: "fa514b83"
-  flow: xtls-rprx-vision
-  name: 香港_4EA85A
-- type: vless
-  server: free.fugui.lol
-  port: 62015
-  udp: true
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  tls: true
-  servername: swdist.apple.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: "fa514b83"
-  flow: xtls-rprx-vision
-  name: 美国_73AA9D
-- type: vless
-  server: 178.248.236.229
+  server: 194.87.242.41
   port: 443
   udp: true
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
   tls: true
-  servername: 144.hexdey.com
-  client-fingerprint: edge
-  reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: "d05a120d3506d2cc"
-  flow: xtls-rprx-vision
-  name: 德国_0E8D9D
-- type: vless
-  server: data4.inboxlv.app
-  port: 443
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  servername: data4.inboxlv.app
+  servername: stream.selectus.ru
   client-fingerprint: firefox
   reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    short-id: ''
+    public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
+    short-id: "b0f839d2a5c7e146"
   flow: xtls-rprx-vision
-  name: 荷兰_C7ACA5
+  name: 法国_353D54
 - type: vless
-  server: 13.141.37.66
+  server: 104.27.88.172
+  port: 80
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-52108a2d5224
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-nr6wpa.app-tp57xz.workers.dev
+  name: 德国_C753BF
+- type: vless
+  server: 103.76.130.155
   port: 443
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 09cf3270-bf1a-42fd-b70b-4b41a6ca25a3
   tls: true
-  servername: 1d5c51g.nl2.h1clayd.click
+  servername: ge1.jetservaki.fit
   client-fingerprint: firefox
   reality-opts:
-    public-key: sy992XzG2BRR1GGvcgbERGR3bbX62zTv7Ldb7A40iGI
-    short-id: "b78f34c34de7200a"
+    public-key: qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg
+    short-id: "884b938083b628d2"
   network: grpc
   grpc-opts:
-    grpc-service-name: "21ddcb1385c3"
-  name: 法国_F8B8AE
+    grpc-service-name: grpc
+  name: 德国_DEF42B
 - type: vless
-  server: gpuger1.inboxlv.app
+  server: 31.76.45.163
   port: 443
   udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  uuid: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
   tls: true
-  servername: gpuger1.inboxlv.app
+  servername: dl-cdn.alpinelinux.org
   client-fingerprint: firefox
   reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+    public-key: wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28
     short-id: ''
-  flow: xtls-rprx-vision
-  name: 荷兰_7663D1
+  name: 德国_2E8FDB
+- type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 德国_A0FDEA
 - type: vless
-  server: data3.inboxlv.app
+  server: 82.202.179.113
   port: 443
   udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  uuid: 081fa8c0-724c-4b0a-aa76-6380ec91b387
   tls: true
-  servername: data3.inboxlv.app
+  servername: h5.smart-life.agency
   client-fingerprint: firefox
   reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    short-id: ''
-  flow: xtls-rprx-vision
-  name: 荷兰_A574AB
+    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
+    short-id: "316d0a3751f3122d"
+  network: grpc
+  grpc-opts:
+    grpc-service-name: google.storage.v2.Storage
+  name: 法国_3ABB99
+- type: vless
+  server: 21fe89t.de35.h1clayd.shop
+  port: 443
+  udp: true
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  tls: true
+  servername: 21fe89t.de35.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+    short-id: "e8ad90b7cad2ed75"
+  name: 德国_5EBBB9
 - type: vless
   server: 185.134.203.106
   port: 443
@@ -129,186 +108,33 @@ proxies:
   uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
   tls: true
   servername: 1.3.3.7
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: "db04ce8bdb8900f1"
   flow: xtls-rprx-vision
-  name: 荷兰_8393B5
-- type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_2C5E18
-- type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_E39254
-- type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_E39E88
-- type: vless
-  server: 87.120.106.21
-  port: 443
-  udp: true
-  uuid: 6d0a21ec-c1f0-4f41-aebe-8a6dafa2030f
-  tls: true
-  servername: challenge.worldoftanks.eu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-  flow: xtls-rprx-vision
-  name: 美国_1D20A5
-- type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_656C3B
+  name: 荷兰_016A63
 - type: ss
   server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 意大利_0A6EE6
-- type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_927AB5
+  name: 意大利_85AA04
 - type: ss
   server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 意大利_48AA35
+  name: 意大利_0A85A6
 - type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 意大利_2B812E
-- type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_2687F5
-- type: vless
-  server: data5.inboxlv.app
-  port: 443
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  servername: data5.inboxlv.app
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    short-id: ''
-  flow: xtls-rprx-vision
-  name: 荷兰_A34FDB
-- type: vless
-  server: 217.60.57.76
-  port: 8443
-  udp: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  tls: true
-  servername: glyphs.larchstatic.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: "c41e35299956dfb4"
-  flow: xtls-rprx-vision
-  name: 意大利_8ADEDA
-- type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 意大利_B55590
-- type: vless
-  server: data6.inboxlv.app
-  port: 443
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  servername: data6.inboxlv.app
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    short-id: ''
-  flow: xtls-rprx-vision
-  name: 荷兰_7C80D3
-- type: vless
-  server: 196.196.148.90
-  port: 443
-  udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  tls: true
-  servername: 7aa271t.es9.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: "42426c882c5fcd41"
-  flow: xtls-rprx-vision
-  name: 西班牙_8E5A82
-- type: vless
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: "0bf55f64"
-  flow: xtls-rprx-vision
-  name: 香港_DF237E
-- type: vless
-  server: data2.inboxlv.app
-  port: 443
-  udp: true
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  servername: data2.inboxlv.app
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    short-id: ''
-  flow: xtls-rprx-vision
-  name: 荷兰_3AA8E0
-- type: vless
-  server: 66.253.5.140
-  port: 443
-  udp: true
-  uuid: a3539939-c3f7-4d9e-a373-55bb3591f035
-  tls: true
-  servername: www.latimes.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY
-    short-id: "d0dc4dceed180046"
-  flow: xtls-rprx-vision
-  name: 美国_42CF5C
+  name: 意大利_1073ED
 - type: vless
   server: 83.141.73.90
   port: 443
@@ -321,7 +147,102 @@ proxies:
     public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
     short-id: "449f801b009f33f4"
   flow: xtls-rprx-vision
-  name: 美国_679B41
+  name: 美国_7A0CA3
+- type: vless
+  server: 196.196.148.90
+  port: 443
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: true
+  servername: 7aa271t.es9.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: "42426c882c5fcd41"
+  flow: xtls-rprx-vision
+  name: 西班牙_417780
+- type: vless
+  server: 47.251.163.147
+  port: 443
+  udp: true
+  uuid: 0aa4c943-cb18-4c8c-80be-34424b93ee29
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA
+    short-id: "d981ca1f40d41290"
+  flow: xtls-rprx-vision
+  name: 美国_FC30E1
+- type: vless
+  server: 171.22.183.156
+  port: 443
+  udp: true
+  uuid: 09cf3270-bf1a-42fd-b70b-4b41a6ca25a3
+  tls: true
+  servername: nl1.jetservaki.fit
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg
+    short-id: "884b938083b628d2"
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 荷兰_AF94AE
+- type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利_5E6081
+- type: vless
+  server: 217.60.57.76
+  port: 8443
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  tls: true
+  servername: glyphs.larchstatic.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: "c41e35299956dfb4"
+  flow: xtls-rprx-vision
+  name: 意大利_108280
+- type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利_287A97
+- type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利_E684CC
+- type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 意大利_C97B3B
+- type: vless
+  server: 89.124.94.227
+  port: 443
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  servername: data2.inboxlv.app
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+    short-id: ''
+  flow: xtls-rprx-vision
+  name: 荷兰_D539A8
 - name: '说明-来源: NodeToolBox'
   type: trojan
   server: 127.0.0.1
@@ -329,7 +250,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 158 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 124 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -355,40 +276,33 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: NodeToolBox'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 158 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 124 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
 - name: 节点选择
   type: select
   proxies:
   - 8元老牌专线机场
-  - 香港_2853D3
-  - 香港_4EA85A
-  - 美国_73AA9D
-  - 德国_0E8D9D
-  - 荷兰_C7ACA5
-  - 法国_F8B8AE
-  - 荷兰_7663D1
-  - 荷兰_A574AB
-  - 荷兰_8393B5
-  - 意大利_2C5E18
-  - 意大利_E39254
-  - 意大利_E39E88
-  - 美国_1D20A5
-  - 意大利_656C3B
-  - 意大利_0A6EE6
-  - 意大利_927AB5
-  - 意大利_48AA35
-  - 意大利_2B812E
-  - 意大利_2687F5
-  - 荷兰_A34FDB
-  - 意大利_8ADEDA
-  - 意大利_B55590
-  - 荷兰_7C80D3
-  - 西班牙_8E5A82
-  - 香港_DF237E
-  - 荷兰_3AA8E0
-  - 美国_42CF5C
-  - 美国_679B41
+  - 法国_353D54
+  - 德国_C753BF
+  - 德国_DEF42B
+  - 德国_2E8FDB
+  - 德国_A0FDEA
+  - 法国_3ABB99
+  - 德国_5EBBB9
+  - 荷兰_016A63
+  - 意大利_85AA04
+  - 意大利_0A85A6
+  - 意大利_1073ED
+  - 美国_7A0CA3
+  - 西班牙_417780
+  - 美国_FC30E1
+  - 荷兰_AF94AE
+  - 意大利_5E6081
+  - 意大利_108280
+  - 意大利_287A97
+  - 意大利_E684CC
+  - 意大利_C97B3B
+  - 荷兰_D539A8
 rules:
 - MATCH,节点选择

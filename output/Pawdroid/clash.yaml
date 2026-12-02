@@ -1,56 +1,17 @@
 proxies:
-- name: 爱沙尼亚+
+- name: 爱尔兰+
   type: vless
-  server: 196.196.148.247
+  server: 83.141.73.90
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   udp: true
+  flow: xtls-rprx-vision
   tls: true
-  servername: 6bab49t.pl4.h1clayd.click
+  servername: e293c7t.us6.h1clayd.click
   client-fingerprint: firefox
   reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: "3fa7061ba75a8305"
-- name: 德国+阿里云
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 新西兰+
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '新西兰+ #2'
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '新西兰+ #3'
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '爱沙尼亚+ #2'
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: "361d0dd59c70516f"
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: "449f801b009f33f4"
 - name: 伊朗+
   type: vless
   server: 217.60.57.76
@@ -64,19 +25,37 @@ proxies:
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: "c41e35299956dfb4"
-- name: 俄罗斯+
+- name: 爱沙尼亚+
   type: vless
-  server: 185.134.203.106
+  server: 196.196.148.85
   port: 443
-  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: 1.3.3.7
+  servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
   reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: "db04ce8bdb8900f1"
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: "361d0dd59c70516f"
+- name: '爱沙尼亚+ #2'
+  type: vless
+  server: 196.196.148.247
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  tls: true
+  servername: 6bab49t.pl4.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: "3fa7061ba75a8305"
+- name: 德国+阿里云
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 - name: '伊朗+ #2'
   type: vless
   server: 31.58.212.76
@@ -86,10 +65,30 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: frames.larchstatic.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: "8c5d1aac44870976"
+- name: 美国+Xerox
+  type: vless
+  server: 13.141.36.43
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6bf329t.nl18.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: "92aee92130b46fe2"
+- name: 新西兰+
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: '说明-来源: Pawdroid/Free-servers'
   type: trojan
   server: 127.0.0.1
@@ -97,7 +96,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 29 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 25 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -123,6 +122,6 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: Pawdroid/Free-servers'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 29 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 25 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
