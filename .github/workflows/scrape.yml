@@ -352,6 +352,9 @@ jobs:
 
       - name: Telegram 通知
         if: always()
+        # 通知是旁路：bot 被踢 / chat_id 失效 / 网络不通 / 报文解析出错，
+        # 一律只记警告，不改变本轮结论；抓取与推送完成就算这一轮完成。
+        continue-on-error: true
         env:
           TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -363,7 +366,7 @@ jobs:
             echo "::warning::未配置 TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID，跳过通知"
             exit 0
           fi
-          python3 - <<'PY'
+          python3 - <<'PY' || echo "::warning::通知脚本异常退出，已忽略（不影响本轮结果）"
           import os, urllib.parse, urllib.request
 
           status = (os.environ.get("JOB_STATUS") or "unknown").strip()
