@@ -1,67 +1,11 @@
 proxies:
-- name: 🇰🇷KR_1|2.3MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: false
-  type: socks5
-- name: 🇭🇰HK_1|598KB/s
-  password: "0324fbc29561"
+- name: 🇺🇸US_1|1.4MB/s
   port: 443
-  server: 5641sdds.df6h451rh.xin
+  server: 172.64.69.89
   skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: "0324fbc29561"
-- name: 🇺🇸US_1|1.0MB/s
-  password: "0324fbc29561"
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: "0324fbc29561"
-- name: 🇺🇸US_2|979KB/s
-  password: "0324fbc29561"
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: sdf65h46wr.df6h451rh.xin
-  type: anytls
-  udp: true
-  username: "0324fbc29561"
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: "a8925b14bd1b"
-  name: 🇳🇱NL_1|1.2MB/s
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8
-    short-id: "eb65f78c05ca55ff"
-  server: a6225ag.nl22.h1clayd.shop
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  xudp: true
-  servername: a6225ag.nl22.h1clayd.shop
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_1|585KB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-  udp: true
-- name: 🇹🇭TH_1|2.7MB/s
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
 - name: '说明-来源: kooker/FreeSubsCheck'
   type: trojan
   server: 127.0.0.1
@@ -69,7 +13,7 @@ proxies:
   password: dummy
   udp: true
   skip-cert-verify: true
-- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1133 个非 ASCII 字符'
+- name: '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1121 个非 ASCII 字符'
   type: trojan
   server: 127.0.0.1
   port: 443
@@ -95,7 +39,7 @@ proxy-groups:
   type: select
   proxies:
   - '说明-来源: kooker/FreeSubsCheck'
-  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1133 个非 ASCII 字符'
+  - '说明-清洗结果: 清理 0 个节点、修复 0 处引用、含 1121 个非 ASCII 字符'
   - '说明-作者: github'
   - '说明-仓库: hkjych/Z'
 - name: 🚀 节点选择
