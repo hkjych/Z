@@ -21,9 +21,6 @@ on:
         default: true
       # 两个都选 false 时:AIO 直接合并(不测延迟/带宽)
 
-  repository_dispatch:           # 由 hkjych/Y 抓取完成时自动触发
-    types: [y-fetch-done]        # 也可手动: POST /repos/hkjych/Z/dispatches
-
 # 同一时间只跑一轮,避免两次运行互相 push 冲突
 concurrency:
   group: scrape
